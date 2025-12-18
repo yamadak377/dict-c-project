@@ -49,7 +49,7 @@ int main( int argc,char *argv[] ){
         { 1280,240,160,520,1080,860 },{ 2770,150,920,450,1830,810 },   // pixel8
         { 675 ,100,100,290,550 ,530 },{ 1230,100,380,290,840 ,530 }    // small
     };
-    int nX,nY,nW,nH,nS;
+    int nX,nY,nW,nH; //,nS;
     int p=0;
     int nMX,nMY,nRX,nRY,nAX,nAY;
     
