@@ -15,7 +15,7 @@ void m_swipe_cmd( int x,int y,int xs,int ys )
     sprintf( s_cmd,"adb shell input swipe %d %d %d %d",x,y,xs,ys );
     system( s_cmd );
 }
-int m_get10key( int n,int *dx,int *dy )
+void m_get10key( int n,int *dx,int *dy )
 {
     if ( n==1 || n==4 || n==7 )             *dx = 1;
     else if ( n==2 || n==5 || n==8 || n==0 )*dx = 2;
@@ -68,7 +68,7 @@ int main( int argc,char *argv[] ){
     nY=s_P[p][1];
     nW=s_P[p][2]-s_P[p][0];
     nH=s_P[p][3]-s_P[p][1];
-    nS=s_P[p][4];
+    // nS=s_P[p][4];
     
     nMX=s_D[p][0];
     nMY=s_D[p][1];
