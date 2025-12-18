@@ -80,7 +80,7 @@ int main( int argc,char *argv[] ){
     int n1,n2,n3;
     int dx1,dx2,dx3;
     int dy1,dy2,dy3;
-    for ( int i=0;i<500;i++ )
+    for ( int i=0;i<5;i++ )
     {
         n1 = (i+1)/100;
         n1 = n1 % 10;
