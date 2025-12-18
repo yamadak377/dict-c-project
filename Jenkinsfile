@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/yamadak377/flick-c-project.git'
+                git branch: 'main', url: 'https://github.com/yamadak377/dict-c-project.git'
             }
         }
         stage('Build') {
@@ -13,7 +13,7 @@ pipeline {
         }
         stage('Test') {
             steps {
-                bat '.\\c_dictionary.exe small_l'
+                bat '.\\c_dictionary.exe pixel8a_p'
             }
         }
     }
